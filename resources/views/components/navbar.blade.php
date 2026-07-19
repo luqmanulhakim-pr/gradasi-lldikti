@@ -2,20 +2,18 @@
     $isHome = request()->routeIs('home') || request()->path() == '/';
 @endphp
 
-<header id="main-navbar" class="fixed w-full top-0 z-50 transition-all duration-300 {{ $isHome ? 'bg-transparent border-b border-transparent' : 'bg-white/90 backdrop-blur-md border-b border-slate-100 shadow-sm scrolled' }}">
+<header id="main-navbar" class="group fixed w-full top-0 z-50 transition-all duration-300 {{ $isHome ? 'bg-transparent border-b border-transparent' : 'bg-white/90 backdrop-blur-md border-b border-slate-100 shadow-sm scrolled' }}">
     <div class="max-w-7xl mx-auto px-6 md:px-12">
         <div class="flex justify-between items-center h-16 sm:h-20">
+            
             <!-- Logo -->
-            <a href="{{ route('home') }}" class="flex-shrink-0 flex items-center gap-2 sm:gap-3">
-                <div class="flex items-center gap-2 sm:gap-3 transition-colors duration-300 logo-bg">
+            <a href="{{ route('home') }}" class="flex-shrink-0 flex items-center">
+                <div class="bg-white group-[.scrolled]:bg-transparent rounded-lg p-1 sm:p-1.5 transition-colors duration-300 flex items-center">
                     <img src="{{ asset('images/Gradasi.png') }}" alt="Logo GRADASI" class="h-10 sm:h-14 w-auto drop-shadow-sm">
                 </div>
-                <div class="hidden md:block ml-1 border-l pl-3 logo-text-container transition-colors duration-300">
-                    <h1 class="text-lg font-bold leading-tight tracking-tight logo-title transition-colors duration-300">GRADASI</h1>
-                    <p class="text-[10px] font-semibold tracking-wide uppercase mt-0.5 logo-subtitle transition-colors duration-300">LLDIKTI Wilayah IV</p>
-                </div>
             </a>
-
+            
+         
             <!-- Desktop Menu -->
             <nav class="hidden md:flex space-x-8">
                 <a href="{{ route('home') }}#beranda"

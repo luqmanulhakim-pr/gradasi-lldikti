@@ -3,7 +3,7 @@
         <div class="flex flex-col md:flex-row justify-between items-end mb-8">
             <div class="max-w-2xl">
                 <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4 leading-snug">Jejak Langkah <span class="text-gradasi-primary relative">Kegiatan<span class="absolute -top-1 -right-3 flex h-3 w-3"></span></span></h2>
-                <p class="text-base md:text-lg text-slate-600 leading-relaxed">Pantau seluruh aksi nyata kolaborasi Pentahelix, baik yang sedang berjalan, akan datang, maupun yang telah sukses dilaksanakan.</p>
+                <p class="text-base md:text-lg text-slate-600 leading-relaxed">Rekam jejak aksi nyata kolaborasi Pentahelix, mencakup program strategis yang telah tuntas, sedang berjalan, maupun rencana perluasan wilayah berikutnya.</p>
             </div>
         </div>
 

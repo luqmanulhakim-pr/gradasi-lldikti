@@ -88,7 +88,7 @@ class KontenLandingSeeder extends Seeder
             [
                 'kunci' => 'hero_deskripsi',
                 'label' => 'Deskripsi Hero',
-                'nilai' => 'Mendukung gerakan "Diktisaintek Berdampak", memastikan kegiatan pendidikan tinggi sains dan teknologi tidak hanya berhenti sebagai output akademik, melainkan menjadi outcome yang dirasakan langsung oleh masyarakat.',
+                'nilai' => 'GRADASI merupakan model fasilitasi kolaborasi yang dikembangkan LLDIKTI Wilayah IV untuk mengorkestrasi sinergi perguruan tinggi, pemerintah daerah, dunia usaha, dan pemangku kepentingan lainnya dalam menyelesaikan berbagai isu strategis melalui pendekatan pentahelix.',
                 'tipe'  => 'teks',
                 'grup'  => 'Hero',
             ],

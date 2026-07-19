@@ -13,7 +13,7 @@
                 LLDIKTI Wilayah IV
             </span>
             <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-4 leading-snug drop-shadow-md">
-                G R A <span class="text-gradasi-primary">D A S I</span>
+                G R A <span class="text-[#ffb808]">D A S I</span>
             </h1>
             <h2 class="text-xl md:text-2xl text-slate-200 mb-6 font-normal drop-shadow">
                 {{ $konten->get('hero_subtitle')?->nilai ?: 'Gotong Royong Akademisi Bersinergi dan Berinovasi' }}

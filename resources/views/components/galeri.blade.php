@@ -5,7 +5,7 @@
                 Momen Berdampak
             </span>
             <h2 class="text-3xl md:text-4xl font-bold text-gradasi-dark mb-4 leading-snug">Galeri Kegiatan</h2>
-            <p class="text-base md:text-lg text-slate-600 leading-relaxed">Melihat langsung aksi nyata kolaborasi Pentahelix di wilayah Jawa Barat dan Banten.</p>
+            <p class="text-base md:text-lg text-slate-600 leading-relaxed">Dokumentasi dampak nyata orkestrasi Pentahelix dalam menyelesaikan isu strategis daerah di Jawa Barat dan Banten.</p>
         </div>
 
         @if($galeriList->isEmpty())

@@ -25,47 +25,47 @@
         </div>
 
         <!-- Middle Graphic & Floating Stats -->
-        <div class="relative flex justify-center items-center mb-24 min-h-[500px] md:min-h-[600px] py-10 max-w-5xl mx-auto">
+        <div class="flex justify-center items-center mb-16 md:mb-24 py-10 w-full px-4">
             
-            <!-- Center Image (Relative z-10) -->
-            <div class="relative z-10 flex justify-center items-center pointer-events-none">
+            <!-- Image & Stats Wrapper -->
+            <div class="relative z-10 inline-block">
+                
                 <img src="{{ $konten['tentang_gambar']?->image_url ?: asset('images/elemen-gradasi.png') }}" 
                      alt="Elemen Pentahelix Gradasi" 
-                     class="w-[400px] md:w-[600px] lg:w-[700px] h-auto drop-shadow-2xl opacity-95">
-            </div>
+                     class="w-[350px] md:w-[600px] lg:w-[700px] h-auto drop-shadow-2xl opacity-95 pointer-events-none">
 
-            <!-- Floating Stat 1: PT (Top Left) -->
-            <div class="absolute top-4 md:top-20 left-0 md:-left-4 z-20 bg-white shadow-xl rounded-xl md:rounded-2xl p-4 md:p-6 flex flex-col items-center justify-center transform -rotate-3 hover:rotate-0 transition-transform duration-300 border border-slate-100 min-w-[140px] md:min-w-[220px]">
-                <div class="text-3xl md:text-5xl font-black text-sky-800 mb-1">
-                    <span class="counter-value" data-target="{{ (int)str_replace('.', '', $konten['stat_jumlah_pt']?->nilai ?: '420') }}">0</span>
+                <!-- Floating Stat 1: PT (Top Left) -->
+                <div class="absolute -top-4 md:-top-8 -left-4 md:-left-16 z-20 bg-white shadow-xl rounded-xl md:rounded-2xl p-4 md:p-6 flex flex-col items-center justify-center transform -rotate-3 hover:rotate-0 transition-transform duration-300 border border-slate-100 min-w-[130px] md:min-w-[200px]">
+                    <div class="text-3xl md:text-5xl font-black text-sky-800 mb-1">
+                        <span class="counter-value" data-target="{{ (int)str_replace('.', '', $konten['stat_jumlah_pt']?->nilai ?: '420') }}">0</span>
+                    </div>
+                    <div class="text-[10px] md:text-xs font-bold text-slate-500 uppercase tracking-widest text-center">Perguruan Tinggi</div>
                 </div>
-                <div class="text-[10px] md:text-xs font-bold text-slate-500 uppercase tracking-widest text-center">Perguruan Tinggi</div>
-            </div>
 
-            <!-- Floating Stat 2: Dosen (Top Right) -->
-            <div class="absolute top-4 md:top-20 right-0 md:-right-4 z-20 bg-white shadow-xl rounded-xl md:rounded-2xl p-4 md:p-6 flex flex-col items-center justify-center transform rotate-3 hover:rotate-0 transition-transform duration-300 border border-slate-100 min-w-[140px] md:min-w-[220px]">
-                <div class="text-3xl md:text-5xl font-black text-amber-600 mb-1">
-                    <span class="counter-value" data-target="{{ (int)str_replace('.', '', $konten['stat_jumlah_dosen']?->nilai ?: '31169') }}">0</span>
+                <!-- Floating Stat 2: Dosen (Top Right) -->
+                <div class="absolute -top-4 md:-top-8 -right-4 md:-right-16 z-20 bg-white shadow-xl rounded-xl md:rounded-2xl p-4 md:p-6 flex flex-col items-center justify-center transform rotate-3 hover:rotate-0 transition-transform duration-300 border border-slate-100 min-w-[130px] md:min-w-[200px]">
+                    <div class="text-3xl md:text-5xl font-black text-amber-600 mb-1">
+                        <span class="counter-value" data-target="{{ (int)str_replace('.', '', $konten['stat_jumlah_dosen']?->nilai ?: '31169') }}">0</span>
+                    </div>
+                    <div class="text-[10px] md:text-xs font-bold text-slate-500 uppercase tracking-widest text-center">Dosen Aktif</div>
                 </div>
-                <div class="text-[10px] md:text-xs font-bold text-slate-500 uppercase tracking-widest text-center">Dosen Aktif</div>
-            </div>
 
-            <!-- Floating Stat 3: Mahasiswa (Bottom Left) -->
-            <div class="absolute bottom-4 md:bottom-20 left-0 md:-left-4 z-20 bg-white shadow-xl rounded-xl md:rounded-2xl p-4 md:p-6 flex flex-col items-center justify-center transform rotate-3 hover:rotate-0 transition-transform duration-300 border border-slate-100 min-w-[140px] md:min-w-[220px]">
-                <div class="text-3xl md:text-5xl font-black text-sky-600 mb-1">
-                    <span class="counter-value" data-target="{{ (int)preg_replace('/[^0-9]/', '', $konten['stat_jumlah_mahasiswa']?->nilai ?: '420') }}">0</span>
+                <!-- Floating Stat 3: Mahasiswa (Bottom Left) -->
+                <div class="absolute -bottom-4 md:-bottom-8 -left-4 md:-left-16 z-20 bg-white shadow-xl rounded-xl md:rounded-2xl p-4 md:p-6 flex flex-col items-center justify-center transform rotate-3 hover:rotate-0 transition-transform duration-300 border border-slate-100 min-w-[130px] md:min-w-[200px]">
+                    <div class="text-3xl md:text-5xl font-black text-sky-600 mb-1">
+                        <span class="counter-value" data-target="{{ (int)preg_replace('/[^0-9]/', '', $konten['stat_jumlah_mahasiswa']?->nilai ?: '420') }}">0</span>
+                    </div>
+                    <div class="text-[10px] md:text-xs font-bold text-slate-500 uppercase tracking-widest text-center">Mahasiswa</div>
                 </div>
-                <div class="text-[10px] md:text-xs font-bold text-slate-500 uppercase tracking-widest text-center">Mahasiswa</div>
-            </div>
 
-            <!-- Floating Stat 4: Prodi (Bottom Right) -->
-            <div class="absolute bottom-4 md:bottom-20 right-0 md:-right-4 z-20 bg-white shadow-xl rounded-xl md:rounded-2xl p-4 md:p-6 flex flex-col items-center justify-center transform -rotate-3 hover:rotate-0 transition-transform duration-300 border border-slate-100 min-w-[140px] md:min-w-[220px]">
-                <div class="text-3xl md:text-5xl font-black text-blue-800 mb-1">
-                    <span class="counter-value" data-target="{{ (int)str_replace('.', '', $konten['stat_jumlah_prodi']?->nilai ?: '1713') }}">0</span>
+                <!-- Floating Stat 4: Prodi (Bottom Right) -->
+                <div class="absolute -bottom-4 md:-bottom-8 -right-4 md:-right-16 z-20 bg-white shadow-xl rounded-xl md:rounded-2xl p-4 md:p-6 flex flex-col items-center justify-center transform -rotate-3 hover:rotate-0 transition-transform duration-300 border border-slate-100 min-w-[130px] md:min-w-[200px]">
+                    <div class="text-3xl md:text-5xl font-black text-blue-800 mb-1">
+                        <span class="counter-value" data-target="{{ (int)str_replace('.', '', $konten['stat_jumlah_prodi']?->nilai ?: '1713') }}">0</span>
+                    </div>
+                    <div class="text-[10px] md:text-xs font-bold text-slate-500 uppercase tracking-widest text-center">Program Studi</div>
                 </div>
-                <div class="text-[10px] md:text-xs font-bold text-slate-500 uppercase tracking-widest text-center">Program Studi</div>
             </div>
-            
         </div>
 
         <!-- 3 Portal Cards -->

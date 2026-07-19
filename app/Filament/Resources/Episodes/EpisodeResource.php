@@ -50,6 +50,11 @@ class EpisodeResource extends Resource
                         ->label('Deskripsi Singkat')
                         ->columnSpanFull()
                         ->maxLength(500),
+                    \Filament\Forms\Components\RichEditor::make('penjelasan')
+                        ->label('Penjelasan Detail Episode')
+                        ->columnSpanFull()
+                        ->fileAttachmentsDisk('public')
+                        ->fileAttachmentsDirectory('episodes/penjelasan'),
                     TextInput::make('link')
                         ->label('Link Eksternal (Opsional)')
                         ->url()

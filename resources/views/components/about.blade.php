@@ -87,12 +87,19 @@
                         <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-grow">
                             {{ $episode->deskripsi }}
                         </p>
-                        @if($episode->link)
-                        <a href="{{ $episode->link }}" target="_blank" class="mt-auto inline-flex items-center text-sm font-bold group/link" style="color: {{ $episode->warna }}">
-                            Buka Portal
-                            <svg class="w-4 h-4 ml-1 transform group-hover/link:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
-                        </a>
-                        @endif
+                        <div class="mt-auto flex flex-wrap items-center gap-4 w-full border-t border-slate-100 pt-4">
+                            <a href="{{ route('episode.show', $episode->id) }}" class="inline-flex items-center text-sm font-bold group/link" style="color: {{ $episode->warna }}">
+                                Lihat Detail
+                                <svg class="w-4 h-4 ml-1 transform group-hover/link:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+                            </a>
+                            
+                            @if($episode->link)
+                            <a href="{{ $episode->link }}" target="_blank" class="inline-flex items-center text-sm font-bold group/link" style="color: {{ $episode->warna }}">
+                                Masuk Aplikasi
+                                <svg class="w-4 h-4 ml-1 transform group-hover/link:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
+                            </a>
+                            @endif
+                        </div>
                     </div>
                 @endforeach
             </div>

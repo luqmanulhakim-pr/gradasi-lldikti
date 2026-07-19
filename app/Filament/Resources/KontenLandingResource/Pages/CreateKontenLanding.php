@@ -1,8 +1,8 @@
 <?php
 
-namespace App\Filament\Resources\KontenLandings\Pages;
+namespace App\Filament\Resources\KontenLandingResource\Pages;
 
-use App\Filament\Resources\KontenLandings\KontenLandingResource;
+use App\Filament\Resources\KontenLandingResource;
 use Filament\Resources\Pages\CreateRecord;
 
 class CreateKontenLanding extends CreateRecord

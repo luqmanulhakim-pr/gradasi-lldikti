@@ -61,7 +61,7 @@
             <!-- Floating Stat 4: Prodi (Bottom Right) -->
             <div class="absolute bottom-4 md:bottom-20 right-0 md:-right-4 z-20 bg-white shadow-xl rounded-xl md:rounded-2xl p-4 md:p-6 flex flex-col items-center justify-center transform -rotate-3 hover:rotate-0 transition-transform duration-300 border border-slate-100 min-w-[140px] md:min-w-[220px]">
                 <div class="text-3xl md:text-5xl font-black text-blue-800 mb-1">
-                    <span class="counter-value" data-target="1713">0</span>
+                    <span class="counter-value" data-target="{{ (int)str_replace('.', '', $konten['stat_jumlah_prodi']?->nilai ?: '1713') }}">0</span>
                 </div>
                 <div class="text-[10px] md:text-xs font-bold text-slate-500 uppercase tracking-widest text-center">Program Studi</div>
             </div>

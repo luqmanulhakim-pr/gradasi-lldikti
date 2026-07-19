@@ -32,6 +32,13 @@ class KontenLandingSeeder extends Seeder
                 'tipe'  => 'teks',
                 'grup'  => 'Statistik',
             ],
+            [
+                'kunci' => 'stat_jumlah_prodi',
+                'label' => 'Jumlah Program Studi',
+                'nilai' => '1.713',
+                'tipe'  => 'teks',
+                'grup'  => 'Statistik',
+            ],
             
             // Tentang
             [

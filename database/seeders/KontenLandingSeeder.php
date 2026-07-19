@@ -98,6 +98,6 @@ class KontenLandingSeeder extends Seeder
             KontenLanding::firstOrCreate(['kunci' => $item['kunci']], $item);
         }
         
-        $this->command->info('Data Konten Landing berhasil disisipkan (tanpa menimpa data yang sudah ada).');
+        $this->command->info('Data Konten Landing berhasil disisipkan.');
     }
 }

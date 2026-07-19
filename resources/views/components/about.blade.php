@@ -34,7 +34,7 @@
                      class="w-[350px] md:w-[600px] lg:w-[700px] h-auto drop-shadow-2xl opacity-95 pointer-events-none">
 
                 <!-- Floating Stat 1: PT (Top Left) -->
-                <div class="absolute top-[5%] md:top-[12%] -left-2 md:left-[2%] z-20 bg-white shadow-xl rounded-xl md:rounded-2xl p-4 md:p-6 flex flex-col items-center justify-center transform -rotate-3 hover:rotate-0 transition-transform duration-300 border border-slate-100 min-w-[130px] md:min-w-[200px]">
+                <div class="absolute top-[5%] md:top-[12%] -left-4 md:-left-[15%] z-20 bg-white shadow-xl rounded-xl md:rounded-2xl p-4 md:p-6 flex flex-col items-center justify-center transform -rotate-3 hover:rotate-0 transition-transform duration-300 border border-slate-100 min-w-[130px] md:min-w-[200px]">
                     <div class="text-3xl md:text-5xl font-black text-sky-800 mb-1">
                         <span class="counter-value" data-target="{{ (int)str_replace('.', '', $konten['stat_jumlah_pt']?->nilai ?: '420') }}">0</span>
                     </div>
@@ -42,7 +42,7 @@
                 </div>
 
                 <!-- Floating Stat 2: Dosen (Top Right) -->
-                <div class="absolute top-[5%] md:top-[12%] -right-2 md:right-[2%] z-20 bg-white shadow-xl rounded-xl md:rounded-2xl p-4 md:p-6 flex flex-col items-center justify-center transform rotate-3 hover:rotate-0 transition-transform duration-300 border border-slate-100 min-w-[130px] md:min-w-[200px]">
+                <div class="absolute top-[5%] md:top-[12%] -right-4 md:-right-[15%] z-20 bg-white shadow-xl rounded-xl md:rounded-2xl p-4 md:p-6 flex flex-col items-center justify-center transform rotate-3 hover:rotate-0 transition-transform duration-300 border border-slate-100 min-w-[130px] md:min-w-[200px]">
                     <div class="text-3xl md:text-5xl font-black text-amber-600 mb-1">
                         <span class="counter-value" data-target="{{ (int)str_replace('.', '', $konten['stat_jumlah_dosen']?->nilai ?: '31169') }}">0</span>
                     </div>
@@ -50,7 +50,7 @@
                 </div>
 
                 <!-- Floating Stat 3: Mahasiswa (Bottom Left) -->
-                <div class="absolute bottom-[5%] md:bottom-[12%] -left-2 md:left-[2%] z-20 bg-white shadow-xl rounded-xl md:rounded-2xl p-4 md:p-6 flex flex-col items-center justify-center transform rotate-3 hover:rotate-0 transition-transform duration-300 border border-slate-100 min-w-[130px] md:min-w-[200px]">
+                <div class="absolute bottom-[5%] md:bottom-[12%] -left-4 md:-left-[15%] z-20 bg-white shadow-xl rounded-xl md:rounded-2xl p-4 md:p-6 flex flex-col items-center justify-center transform rotate-3 hover:rotate-0 transition-transform duration-300 border border-slate-100 min-w-[130px] md:min-w-[200px]">
                     <div class="text-3xl md:text-5xl font-black text-sky-600 mb-1">
                         <span class="counter-value" data-target="{{ (int)preg_replace('/[^0-9]/', '', $konten['stat_jumlah_mahasiswa']?->nilai ?: '420') }}">0</span>
                     </div>
@@ -58,7 +58,7 @@
                 </div>
 
                 <!-- Floating Stat 4: Prodi (Bottom Right) -->
-                <div class="absolute bottom-[5%] md:bottom-[12%] -right-2 md:right-[2%] z-20 bg-white shadow-xl rounded-xl md:rounded-2xl p-4 md:p-6 flex flex-col items-center justify-center transform -rotate-3 hover:rotate-0 transition-transform duration-300 border border-slate-100 min-w-[130px] md:min-w-[200px]">
+                <div class="absolute bottom-[5%] md:bottom-[12%] -right-4 md:-right-[15%] z-20 bg-white shadow-xl rounded-xl md:rounded-2xl p-4 md:p-6 flex flex-col items-center justify-center transform -rotate-3 hover:rotate-0 transition-transform duration-300 border border-slate-100 min-w-[130px] md:min-w-[200px]">
                     <div class="text-3xl md:text-5xl font-black text-blue-800 mb-1">
                         <span class="counter-value" data-target="{{ (int)str_replace('.', '', $konten['stat_jumlah_prodi']?->nilai ?: '1713') }}">0</span>
                     </div>

@@ -26,8 +26,8 @@
             <div class="flex flex-col items-center justify-center mt-12 pt-8 border-t border-white/10 max-w-lg mx-auto">
                 <span class="text-xs text-slate-400 uppercase tracking-widest font-semibold mb-6">Didukung Penuh Oleh</span>
                 <div class="flex items-center justify-center gap-6 md:gap-10">
-                    <img src="{{ asset('images/lldikti4.png') }}" alt="LLDIKTI Wilayah 4" class="h-12 sm:h-16 w-auto drop-shadow-md opacity-90 hover:opacity-100 transition-opacity">
-                    <img src="{{ asset('images/diktisaintek.png') }}" alt="Diktisaintek Berdampak" class="h-12 sm:h-16 w-auto drop-shadow-md opacity-90 hover:opacity-100 transition-opacity">
+                    <img src="{{ asset('images/lldikti4.png') }}" alt="LLDIKTI Wilayah 4" class="h-auto w-auto max-h-12 sm:max-h-16 max-w-[150px] sm:max-w-[200px] object-contain drop-shadow-md opacity-90 hover:opacity-100 transition-opacity">
+                    <img src="{{ asset('images/diktisaintek.png') }}" alt="Diktisaintek Berdampak" class="h-auto w-auto max-h-12 sm:max-h-16 max-w-[150px] sm:max-w-[200px] object-contain drop-shadow-md opacity-90 hover:opacity-100 transition-opacity">
                 </div>
             </div>
         </div>

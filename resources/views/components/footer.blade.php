@@ -4,9 +4,9 @@
             <!-- Brand & About -->
             <div class="lg:col-span-1">
                 <div class="flex items-center gap-4 mb-6">
-                    <img src="/images/lldikti4.png" alt="Logo LLDIKTI" class="h-10 w-auto brightness-0 invert opacity-90">
+                    <img src="{{ asset('images/lldikti4.png') }}" alt="Logo LLDIKTI" class="h-auto w-auto max-h-10 max-w-[120px] object-contain brightness-0 invert opacity-90">
                     <div class="w-px h-10 bg-white/20"></div>
-                    <img src="/images/Gradasi.png" alt="Logo GRADASI" class="h-12 w-auto brightness-0 invert opacity-90">
+                    <img src="{{ asset('images/Gradasi.png') }}" alt="Logo GRADASI" class="h-auto w-auto max-h-12 max-w-[120px] object-contain brightness-0 invert opacity-90">
                 </div>
                 <p class="text-sm text-gray-400 leading-relaxed mb-6">
                     Gotong Royong Akademisi Bersinergi dan Berinovasi. Mewujudkan kolaborasi nyata perguruan tinggi untuk masyarakat Jawa Barat dan Banten.

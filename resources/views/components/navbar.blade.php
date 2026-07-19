@@ -8,7 +8,7 @@
             <!-- Logo -->
             <a href="{{ route('home') }}" class="flex-shrink-0 flex items-center gap-2 sm:gap-3">
                 <div class="flex items-center gap-2 sm:gap-3 transition-colors duration-300 logo-bg">
-                    <img src="/build/assets/logo-gradasi.png" alt="Logo GRADASI" class="h-10 sm:h-14 w-auto drop-shadow-sm">
+                    <img src="{{ asset('images/Gradasi.png') }}" alt="Logo GRADASI" class="h-10 sm:h-14 w-auto drop-shadow-sm">
                 </div>
                 <div class="hidden md:block ml-1 border-l pl-3 logo-text-container transition-colors duration-300">
                     <h1 class="text-lg font-bold leading-tight tracking-tight logo-title transition-colors duration-300">GRADASI</h1>

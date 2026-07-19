@@ -29,7 +29,7 @@
             
             <!-- Center Image (Absolute & Larger) -->
             <div class="absolute inset-0 z-10 flex justify-center items-center pointer-events-none">
-                <img src="{{ $konten['tentang_gambar']?->image_url ?? asset('build/assets/elemen-gradasi.png') }}" 
+                <img src="{{ $konten['tentang_gambar']?->image_url ?? asset('images/elemen-gradasi.png') }}" 
                      alt="Elemen Pentahelix Gradasi" 
                      class="w-[500px] md:w-[700px] h-auto drop-shadow-2xl opacity-95">
             </div>

@@ -15,11 +15,11 @@ class AdminSeeder extends Seeder
             [
                 'name'     => 'Administrator GRADASI',
                 'email'    => 'admin@lldikti4.or.id',
-                'password' => Hash::make('gradasi2025!'),
+                'password' => Hash::make('gradalldik4si!'),
                 'role'     => 'admin',
             ]
         );
 
-        $this->command->info('Admin user seeded: admin@lldikti4.or.id / gradasi2025!');
+        $this->command->info('Admin user seeded: admin@lldikti4.or.id / gradalldik4si!');
     }
 }

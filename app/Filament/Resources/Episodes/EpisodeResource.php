@@ -36,8 +36,8 @@ class EpisodeResource extends Resource
         return $schema
             ->components([
                 Grid::make(3)->schema([
-                    \Filament\Forms\Components\Group::make()->schema([
-                        \Filament\Forms\Components\Section::make('Informasi Utama')->schema([
+                    \Filament\Schemas\Components\Group::make()->schema([
+                        \Filament\Schemas\Components\Section::make('Informasi Utama')->schema([
                             TextInput::make('nama')
                                 ->label('Nama Episode (Pendek)')
                                 ->placeholder('Misal: Episode 4')
@@ -60,8 +60,8 @@ class EpisodeResource extends Resource
                         ])->columns(2),
                     ])->columnSpan(['default' => 3, 'md' => 2]),
                     
-                    \Filament\Forms\Components\Group::make()->schema([
-                        \Filament\Forms\Components\Section::make('Media & Tampilan')->schema([
+                    \Filament\Schemas\Components\Group::make()->schema([
+                        \Filament\Schemas\Components\Section::make('Media & Tampilan')->schema([
                             FileUpload::make('logo_path')
                                 ->label('Logo Episode (Opsional)')
                                 ->image()

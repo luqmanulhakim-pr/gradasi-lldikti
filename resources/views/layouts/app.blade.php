@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>@stack('title'){{ config('app.name', 'Gradasi') }} - LLDIKTI Wilayah IV</title>
+    <title>@stack('title')Gradasi - LLDIKTI Wilayah IV</title>
     <link rel="icon" type="image/png" href="{{ asset('images/Gradasi.png') }}">
     
     <meta name="description" content="@yield('meta_description', 'Gotong Royong Akademisi Bersinergi dan Berinovasi - Portal Utama KKN Tematik, Publikasi, dan Ekonomi & Sampah LLDIKTI Wilayah IV')">

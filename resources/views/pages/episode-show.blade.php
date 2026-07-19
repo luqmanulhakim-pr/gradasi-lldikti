@@ -7,7 +7,12 @@
 
 {{-- ── Hero / Cover ──────────────────────────────────────────────────────── --}}
 <div class="w-full relative overflow-hidden" style="background-color: {{ $episode->warna === 'gradasi-primary' ? '#1B3A6B' : $episode->warna }};">
-    <div class="absolute inset-0 w-full h-full bg-slate-900/40 z-0"></div>
+    @if($episode->background_image)
+        <img src="{{ asset('storage/' . $episode->background_image) }}"
+             alt="{{ $episode->judul }}"
+             class="absolute inset-0 w-full h-full object-cover opacity-25 z-0">
+    @endif
+    <div class="absolute inset-0 w-full h-full bg-slate-900/50 z-0"></div>
     <div class="relative max-w-5xl mx-auto px-6 md:px-12 pt-32 pb-16 z-10">
         
         <a href="{{ route('home') }}#program"

@@ -7,7 +7,7 @@ use Illuminate\Database\Eloquent\Model;
 class Episode extends Model
 {
     protected $fillable = [
-        'nama', 'judul', 'deskripsi', 'penjelasan', 'link', 'logo_path', 'warna', 'urutan', 'is_active'
+        'nama', 'judul', 'deskripsi', 'penjelasan', 'link', 'logo_path', 'background_image', 'warna', 'urutan', 'is_active'
     ];
 
     protected $casts = [

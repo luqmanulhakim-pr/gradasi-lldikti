@@ -35,46 +35,61 @@ class EpisodeResource extends Resource
     {
         return $schema
             ->components([
-                Grid::make(2)->schema([
-                    TextInput::make('nama')
-                        ->label('Nama Episode (Pendek)')
-                        ->placeholder('Misal: Episode 4')
-                        ->required()
-                        ->maxLength(255),
-                    TextInput::make('judul')
-                        ->label('Judul / Topik Episode')
-                        ->placeholder('Misal: Desa Inovatif')
-                        ->required()
-                        ->maxLength(255),
-                    Textarea::make('deskripsi')
-                        ->label('Deskripsi Singkat')
-                        ->columnSpanFull()
-                        ->maxLength(500),
-                    \Filament\Forms\Components\RichEditor::make('penjelasan')
-                        ->label('Penjelasan Detail Episode')
-                        ->columnSpanFull()
-                        ->fileAttachmentsDisk('public')
-                        ->fileAttachmentsDirectory('episodes/penjelasan'),
-                    TextInput::make('link')
-                        ->label('Link Eksternal (Opsional)')
-                        ->url()
-                        ->maxLength(255),
-                    FileUpload::make('logo_path')
-                        ->label('Logo Episode (Opsional)')
-                        ->image()
-                        ->disk('public')
-                        ->directory('episodes')
-                        ->maxSize(2048),
-                    ColorPicker::make('warna')
-                        ->label('Warna Aksen')
-                        ->default('#1B3A6B'),
-                    TextInput::make('urutan')
-                        ->label('Urutan Tampil')
-                        ->numeric()
-                        ->default(0),
-                    Toggle::make('is_active')
-                        ->label('Aktif / Tampilkan di Landing Page')
-                        ->default(true),
+                Grid::make(3)->schema([
+                    \Filament\Forms\Components\Group::make()->schema([
+                        \Filament\Forms\Components\Section::make('Informasi Utama')->schema([
+                            TextInput::make('nama')
+                                ->label('Nama Episode (Pendek)')
+                                ->placeholder('Misal: Episode 4')
+                                ->required()
+                                ->maxLength(255),
+                            TextInput::make('judul')
+                                ->label('Judul / Topik Episode')
+                                ->placeholder('Misal: Desa Inovatif')
+                                ->required()
+                                ->maxLength(255),
+                            Textarea::make('deskripsi')
+                                ->label('Deskripsi Singkat')
+                                ->columnSpanFull()
+                                ->maxLength(500),
+                            \Filament\Forms\Components\RichEditor::make('penjelasan')
+                                ->label('Penjelasan Detail Episode')
+                                ->columnSpanFull()
+                                ->fileAttachmentsDisk('public')
+                                ->fileAttachmentsDirectory('episodes/penjelasan'),
+                        ])->columns(2),
+                    ])->columnSpan(['default' => 3, 'md' => 2]),
+                    
+                    \Filament\Forms\Components\Group::make()->schema([
+                        \Filament\Forms\Components\Section::make('Media & Tampilan')->schema([
+                            FileUpload::make('logo_path')
+                                ->label('Logo Episode (Opsional)')
+                                ->image()
+                                ->disk('public')
+                                ->directory('episodes')
+                                ->maxSize(2048),
+                            FileUpload::make('background_image')
+                                ->label('Background Hero (Opsional)')
+                                ->image()
+                                ->disk('public')
+                                ->directory('episodes/backgrounds')
+                                ->maxSize(5120),
+                            ColorPicker::make('warna')
+                                ->label('Warna Aksen')
+                                ->default('#1B3A6B'),
+                            TextInput::make('link')
+                                ->label('Link Eksternal (Opsional)')
+                                ->url()
+                                ->maxLength(255),
+                            TextInput::make('urutan')
+                                ->label('Urutan Tampil')
+                                ->numeric()
+                                ->default(0),
+                            Toggle::make('is_active')
+                                ->label('Aktif / Tampilkan di Landing Page')
+                                ->default(true),
+                        ]),
+                    ])->columnSpan(['default' => 3, 'md' => 1]),
                 ])
             ]);
     }

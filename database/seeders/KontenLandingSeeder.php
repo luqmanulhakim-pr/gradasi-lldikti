@@ -95,9 +95,9 @@ class KontenLandingSeeder extends Seeder
         ];
 
         foreach ($data as $item) {
-            KontenLanding::updateOrCreate(['kunci' => $item['kunci']], $item);
+            KontenLanding::firstOrCreate(['kunci' => $item['kunci']], $item);
         }
         
-        $this->command->info('Data Konten Landing berhasil disisipkan.');
+        $this->command->info('Data Konten Landing berhasil disisipkan (tanpa menimpa data yang sudah ada).');
     }
 }

@@ -1,7 +1,7 @@
 <section id="beranda" class="relative min-h-screen flex items-center overflow-hidden">
     <!-- Background Image -->
     <div class="absolute inset-0 z-0 bg-slate-900">
-        <img src="{{ $konten['hero_background']?->image_url ?: '' }}" 
+        <img src="{{ $konten->get('hero_background')?->image_url ?: '' }}" 
              alt="Background" 
              class="absolute top-0 left-0 w-full h-full object-cover opacity-30">
         <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/60 to-transparent"></div>
@@ -16,10 +16,10 @@
                 G R A <span class="text-gradasi-primary">D A S I</span>
             </h1>
             <h2 class="text-xl md:text-2xl text-slate-200 mb-6 font-normal drop-shadow">
-                {{ $konten['hero_subtitle']?->nilai ?: 'Gotong Royong Akademisi Bersinergi dan Berinovasi' }}
+                {{ $konten->get('hero_subtitle')?->nilai ?: 'Gotong Royong Akademisi Bersinergi dan Berinovasi' }}
             </h2>
             <p class="text-base md:text-lg text-slate-300 mb-8 max-w-2xl mx-auto leading-relaxed">
-                {{ $konten['hero_deskripsi']?->nilai ?: 'Mendukung gerakan "Diktisaintek Berdampak", memastikan kegiatan pendidikan tinggi sains dan teknologi tidak hanya berhenti sebagai output akademik, melainkan menjadi outcome yang dirasakan langsung oleh masyarakat.' }}
+                {{ $konten->get('hero_deskripsi')?->nilai ?: 'Mendukung gerakan "Diktisaintek Berdampak", memastikan kegiatan pendidikan tinggi sains dan teknologi tidak hanya berhenti sebagai output akademik, melainkan menjadi outcome yang dirasakan langsung oleh masyarakat.' }}
             </p>
             
             <!-- Supporting Logos -->

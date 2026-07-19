@@ -28,7 +28,7 @@ class AdminPanelProvider extends PanelProvider
             ->path('admin')
             ->login()
             ->brandName('GRADASI Admin')
-            ->brandLogo(asset('build/assets/logo-gradasi.png'))
+            ->brandLogo(asset('images/Gradasi.png'))
             ->brandLogoHeight('2.5rem')
             ->favicon(asset('favicon.ico'))
             ->colors([

@@ -28,7 +28,7 @@
                             'Apresiasi' => ['label' => 'text-gradasi-teal',      'cat' => 'Apresiasi'],
                             'Lainnya'   => ['label' => 'text-gradasi-primary',   'cat' => 'Lainnya'],
                         ];
-                        $catColor = $categoryColors[$foto->kategori] ?? ['label' => 'text-gradasi-primary', 'cat' => $foto->kategori ?? ''];
+                        $catColor = $categoryColors[$foto->kategori] ?: ['label' => 'text-gradasi-primary', 'cat' => $foto->kategori ?: ''];
                     @endphp
 
                     <div class="relative rounded-2xl overflow-hidden group shadow-sm bg-slate-100 aspect-[4/3]">

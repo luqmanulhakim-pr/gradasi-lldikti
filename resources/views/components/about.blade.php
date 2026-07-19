@@ -11,15 +11,15 @@
             <span class="inline-block py-1.5 px-4 rounded-full bg-white text-gradasi-primary shadow-sm text-xs font-bold mb-6 tracking-widest uppercase border border-sky-100">
                 Kolaborasi Pentahelix
             </span>
-            <h2 class="text-2xl md:text-4xl font-bold text-slate-900 mb-6 leading-snug">{{ $konten['tentang_judul']?->nilai ?? 'Membangun Ekosistem Inovasi Perguruan Tinggi' }}</h2>
+            <h2 class="text-2xl md:text-4xl font-bold text-slate-900 mb-6 leading-snug">{{ $konten['tentang_judul']?->nilai ?: 'Membangun Ekosistem Inovasi Perguruan Tinggi' }}</h2>
             <div class="w-20 h-1.5 bg-gradasi-secondary rounded-full mb-8"></div>
             
             <div class="prose prose-slate prose-lg max-w-none mb-10">
                 <p class="text-slate-600 leading-relaxed mb-6">
-                {{ $konten['tentang_paragraf_1']?->nilai ?? 'GRADASI melibatkan kolaborasi erat Pentahelix antara Perguruan Tinggi, LLDIKTI, Pemerintah Daerah, DUDI (Dunia Usaha Dunia Industri), dan Masyarakat.' }}
+                {{ $konten['tentang_paragraf_1']?->nilai ?: 'GRADASI melibatkan kolaborasi erat Pentahelix antara Perguruan Tinggi, LLDIKTI, Pemerintah Daerah, DUDI (Dunia Usaha Dunia Industri), dan Masyarakat.' }}
                 </p>
                 <p class="text-slate-600 leading-relaxed">
-                {{ $konten['tentang_paragraf_2']?->nilai ?? 'Sebagai daya pendorong program ini, ekosistem LLDIKTI Wilayah IV (Jawa Barat & Banten) bergerak bersama untuk mewujudkan inovasi nyata yang dirasakan masyarakat.' }}
+                {{ $konten['tentang_paragraf_2']?->nilai ?: 'Sebagai daya pendorong program ini, ekosistem LLDIKTI Wilayah IV (Jawa Barat & Banten) bergerak bersama untuk mewujudkan inovasi nyata yang dirasakan masyarakat.' }}
                 </p>
             </div>
         </div>
@@ -29,7 +29,7 @@
             
             <!-- Center Image (Absolute & Larger) -->
             <div class="absolute inset-0 z-10 flex justify-center items-center pointer-events-none">
-                <img src="{{ $konten['tentang_gambar']?->image_url ?? asset('images/elemen-gradasi.png') }}" 
+                <img src="{{ $konten['tentang_gambar']?->image_url ?: asset('images/elemen-gradasi.png') }}" 
                      alt="Elemen Pentahelix Gradasi" 
                      class="w-[500px] md:w-[700px] h-auto drop-shadow-2xl opacity-95">
             </div>

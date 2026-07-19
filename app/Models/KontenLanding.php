@@ -32,7 +32,7 @@ class KontenLanding extends Model
     {
         if (empty($this->nilai)) return '';
         if (\Illuminate\Support\Str::startsWith($this->nilai, ['http://', 'https://'])) return $this->nilai;
-        if (\Illuminate\Support\Str::startsWith($this->nilai, 'build/')) return asset($this->nilai);
+        if (\Illuminate\Support\Str::startsWith($this->nilai, ['build/', 'images/'])) return asset($this->nilai);
         return asset('storage/' . $this->nilai);
     }
 }

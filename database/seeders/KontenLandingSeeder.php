@@ -65,7 +65,7 @@ class KontenLandingSeeder extends Seeder
             [
                 'kunci' => 'tentang_gambar',
                 'label' => 'Gambar Pentahelix (Tentang)',
-                'nilai' => 'build/assets/elemen-gradasi.png',
+                'nilai' => 'images/elemen-gradasi.png',
                 'tipe'  => 'gambar',
                 'grup'  => 'Tentang',
             ],

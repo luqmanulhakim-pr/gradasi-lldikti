@@ -25,46 +25,51 @@
         </div>
 
         <!-- Middle Graphic & Floating Stats -->
-        <div class="relative flex justify-center items-center mb-24 min-h-[500px] py-10">
+        <div class="relative flex justify-center items-center mb-24 min-h-[480px] py-10">
             
-            <!-- Center Image (Absolute & Larger) -->
+            <!-- Center Image -->
             <div class="absolute inset-0 z-10 flex justify-center items-center pointer-events-none">
                 <img src="{{ $konten['tentang_gambar']?->image_url ?: asset('images/elemen-gradasi.png') }}" 
                      alt="Elemen Pentahelix Gradasi" 
-                     class="w-[500px] md:w-[700px] h-auto drop-shadow-2xl opacity-95">
+                     class="w-[460px] md:w-[600px] h-auto drop-shadow-2xl opacity-95">
             </div>
 
-            
-            <!-- Connector lines SVG (Desktop only) -->
-            <svg class="absolute inset-0 w-full h-full hidden lg:block opacity-20 pointer-events-none z-0">
-                <path d="M 50% 50% Q 30% 20% 18% 18%" stroke="currentColor" stroke-width="2" stroke-dasharray="6,6" fill="none" class="text-gradasi-primary" />
-                <path d="M 50% 50% Q 70% 20% 82% 18%" stroke="currentColor" stroke-width="2" stroke-dasharray="6,6" fill="none" class="text-gradasi-secondary" />
-                <path d="M 50% 50% Q 30% 80% 20% 80%" stroke="currentColor" stroke-width="2" stroke-dasharray="6,6" fill="none" class="text-gradasi-teal" />
-                <path d="M 50% 50% Q 70% 80% 80% 80%" stroke="currentColor" stroke-width="2" stroke-dasharray="6,6" fill="none" class="text-blue-800" />
-            </svg>
-        </div>
+            <!-- TOP LEFT: Jumlah PT -->
+            <div class="absolute top-0 left-0 z-20 bg-white rounded-2xl shadow-xl border border-slate-100 px-6 py-4 text-left w-40 md:w-48">
+                <div class="text-3xl md:text-4xl font-extrabold text-gradasi-primary leading-none counter-value" 
+                     data-target="{{ preg_replace('/[^0-9]/', '', $konten['stat_jumlah_pt']?->nilai ?? '420') }}"
+                     data-suffix="{{ preg_replace('/[0-9.,]/', '', $konten['stat_jumlah_pt']?->nilai ?? '') }}">
+                    {{ $konten['stat_jumlah_pt']?->nilai ?: '420' }}
+                </div>
+                <div class="text-[10px] font-bold uppercase tracking-widest text-slate-500 mt-1">Perguruan Tinggi</div>
+            </div>
 
-        <!-- Statistik Section -->
-        <div class="relative z-20 bg-white/90 backdrop-blur-md border border-sky-100 shadow-xl rounded-3xl p-8 md:p-12 max-w-5xl mx-auto mb-24">
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
-                <div class="p-4">
-                    <div class="text-4xl md:text-5xl font-extrabold text-gradasi-primary mb-2 drop-shadow-sm">
-                        {{ $konten['stat_jumlah_pt']?->nilai ?: '420' }}
-                    </div>
-                    <div class="text-slate-600 font-semibold uppercase tracking-wider text-sm">Perguruan Tinggi</div>
+            <!-- TOP RIGHT: Jumlah Dosen -->
+            <div class="absolute top-0 right-0 z-20 bg-white rounded-2xl shadow-xl border border-slate-100 px-6 py-4 text-left w-40 md:w-48">
+                <div class="text-3xl md:text-4xl font-extrabold text-gradasi-secondary leading-none counter-value"
+                     data-target="{{ preg_replace('/[^0-9]/', '', $konten['stat_jumlah_dosen']?->nilai ?? '31169') }}"
+                     data-suffix="{{ preg_replace('/[0-9.,]/', '', $konten['stat_jumlah_dosen']?->nilai ?? '') }}">
+                    {{ $konten['stat_jumlah_dosen']?->nilai ?: '31.169' }}
                 </div>
-                <div class="p-4 md:border-l md:border-r border-sky-100">
-                    <div class="text-4xl md:text-5xl font-extrabold text-gradasi-secondary mb-2 drop-shadow-sm">
-                        {{ $konten['stat_jumlah_dosen']?->nilai ?: '31.169' }}
-                    </div>
-                    <div class="text-slate-600 font-semibold uppercase tracking-wider text-sm">Dosen Aktif</div>
+                <div class="text-[10px] font-bold uppercase tracking-widest text-slate-500 mt-1">Dosen Aktif</div>
+            </div>
+
+            <!-- BOTTOM LEFT: Jumlah Mahasiswa -->
+            <div class="absolute bottom-0 left-0 z-20 bg-white rounded-2xl shadow-xl border border-slate-100 px-6 py-4 text-left w-40 md:w-48">
+                <div class="text-3xl md:text-4xl font-extrabold text-sky-500 leading-none counter-value-text">
+                    {{ $konten['stat_jumlah_mahasiswa']?->nilai ?: '756K+' }}
                 </div>
-                <div class="p-4">
-                    <div class="text-4xl md:text-5xl font-extrabold text-sky-600 mb-2 drop-shadow-sm">
-                        {{ $konten['stat_jumlah_mahasiswa']?->nilai ?: '756K+' }}
-                    </div>
-                    <div class="text-slate-600 font-semibold uppercase tracking-wider text-sm">Mahasiswa</div>
+                <div class="text-[10px] font-bold uppercase tracking-widest text-slate-500 mt-1">Mahasiswa</div>
+            </div>
+
+            <!-- BOTTOM RIGHT: Program Studi -->
+            <div class="absolute bottom-0 right-0 z-20 bg-white rounded-2xl shadow-xl border border-slate-100 px-6 py-4 text-left w-40 md:w-48">
+                <div class="text-3xl md:text-4xl font-extrabold text-blue-800 leading-none counter-value" 
+                     data-target="1713"
+                     data-suffix="">
+                    1.713
                 </div>
+                <div class="text-[10px] font-bold uppercase tracking-widest text-slate-500 mt-1">Program Studi</div>
             </div>
         </div>
 
@@ -112,8 +117,9 @@
 
         const animateCounter = (counter) => {
             const target = +counter.getAttribute('data-target');
-            const duration = 2000; 
-            const frameDuration = 1000 / 60; 
+            const suffix = counter.getAttribute('data-suffix') || '';
+            const duration = 2000;
+            const frameDuration = 1000 / 60;
             const totalFrames = Math.round(duration / frameDuration);
             let frame = 0;
             
@@ -124,11 +130,11 @@
                 const progress = easeOutQuad(frame / totalFrames);
                 const currentCount = Math.round(target * progress);
                 
-                counter.innerText = formatNumber(currentCount);
+                counter.innerText = formatNumber(currentCount) + suffix;
                 
                 if (frame === totalFrames) {
                     clearInterval(countInterval);
-                    counter.innerText = formatNumber(target);
+                    counter.innerText = formatNumber(target) + suffix;
                 }
             }, frameDuration);
         };
@@ -154,3 +160,4 @@
         });
     });
 </script>
+

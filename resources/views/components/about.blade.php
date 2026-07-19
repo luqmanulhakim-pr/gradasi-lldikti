@@ -25,52 +25,47 @@
         </div>
 
         <!-- Middle Graphic & Floating Stats -->
-        <div class="relative flex justify-center items-center mb-24 min-h-[480px] py-10">
+        <div class="relative flex justify-center items-center mb-24 min-h-[500px] md:min-h-[600px] py-10 max-w-5xl mx-auto">
             
-            <!-- Center Image -->
-            <div class="absolute inset-0 z-10 flex justify-center items-center pointer-events-none">
+            <!-- Center Image (Relative z-10) -->
+            <div class="relative z-10 flex justify-center items-center pointer-events-none">
                 <img src="{{ $konten['tentang_gambar']?->image_url ?: asset('images/elemen-gradasi.png') }}" 
                      alt="Elemen Pentahelix Gradasi" 
-                     class="w-[460px] md:w-[600px] h-auto drop-shadow-2xl opacity-95">
+                     class="w-[400px] md:w-[600px] lg:w-[700px] h-auto drop-shadow-2xl opacity-95">
             </div>
 
-            <!-- TOP LEFT: Jumlah PT -->
-            <div class="absolute top-0 left-0 z-20 bg-white rounded-2xl shadow-xl border border-slate-100 px-6 py-4 text-left w-40 md:w-48">
-                <div class="text-3xl md:text-4xl font-extrabold text-gradasi-primary leading-none counter-value" 
-                     data-target="{{ preg_replace('/[^0-9]/', '', $konten['stat_jumlah_pt']?->nilai ?? '420') }}"
-                     data-suffix="{{ preg_replace('/[0-9.,]/', '', $konten['stat_jumlah_pt']?->nilai ?? '') }}">
-                    {{ $konten['stat_jumlah_pt']?->nilai ?: '420' }}
+            <!-- Floating Stat 1: PT (Top Left) -->
+            <div class="absolute top-4 md:top-20 left-0 md:-left-4 z-20 bg-white shadow-xl rounded-xl md:rounded-2xl p-4 md:p-6 flex flex-col items-center justify-center transform -rotate-3 hover:rotate-0 transition-transform duration-300 border border-slate-100 min-w-[140px] md:min-w-[220px]">
+                <div class="text-3xl md:text-5xl font-black text-sky-800 mb-1">
+                    <span class="counter-value" data-target="{{ (int)str_replace('.', '', $konten['stat_jumlah_pt']?->nilai ?: '420') }}">0</span>
                 </div>
-                <div class="text-[10px] font-bold uppercase tracking-widest text-slate-500 mt-1">Perguruan Tinggi</div>
+                <div class="text-[10px] md:text-xs font-bold text-slate-500 uppercase tracking-widest text-center">Perguruan Tinggi</div>
             </div>
 
-            <!-- TOP RIGHT: Jumlah Dosen -->
-            <div class="absolute top-0 right-0 z-20 bg-white rounded-2xl shadow-xl border border-slate-100 px-6 py-4 text-left w-40 md:w-48">
-                <div class="text-3xl md:text-4xl font-extrabold text-gradasi-secondary leading-none counter-value"
-                     data-target="{{ preg_replace('/[^0-9]/', '', $konten['stat_jumlah_dosen']?->nilai ?? '31169') }}"
-                     data-suffix="{{ preg_replace('/[0-9.,]/', '', $konten['stat_jumlah_dosen']?->nilai ?? '') }}">
-                    {{ $konten['stat_jumlah_dosen']?->nilai ?: '31.169' }}
+            <!-- Floating Stat 2: Dosen (Top Right) -->
+            <div class="absolute top-4 md:top-20 right-0 md:-right-4 z-20 bg-white shadow-xl rounded-xl md:rounded-2xl p-4 md:p-6 flex flex-col items-center justify-center transform rotate-3 hover:rotate-0 transition-transform duration-300 border border-slate-100 min-w-[140px] md:min-w-[220px]">
+                <div class="text-3xl md:text-5xl font-black text-amber-600 mb-1">
+                    <span class="counter-value" data-target="{{ (int)str_replace('.', '', $konten['stat_jumlah_dosen']?->nilai ?: '31169') }}">0</span>
                 </div>
-                <div class="text-[10px] font-bold uppercase tracking-widest text-slate-500 mt-1">Dosen Aktif</div>
+                <div class="text-[10px] md:text-xs font-bold text-slate-500 uppercase tracking-widest text-center">Dosen Aktif</div>
             </div>
 
-            <!-- BOTTOM LEFT: Jumlah Mahasiswa -->
-            <div class="absolute bottom-0 left-0 z-20 bg-white rounded-2xl shadow-xl border border-slate-100 px-6 py-4 text-left w-40 md:w-48">
-                <div class="text-3xl md:text-4xl font-extrabold text-sky-500 leading-none counter-value-text">
-                    {{ $konten['stat_jumlah_mahasiswa']?->nilai ?: '756K+' }}
+            <!-- Floating Stat 3: Mahasiswa (Bottom Left) -->
+            <div class="absolute bottom-4 md:bottom-20 left-0 md:-left-4 z-20 bg-white shadow-xl rounded-xl md:rounded-2xl p-4 md:p-6 flex flex-col items-center justify-center transform rotate-3 hover:rotate-0 transition-transform duration-300 border border-slate-100 min-w-[140px] md:min-w-[220px]">
+                <div class="text-3xl md:text-5xl font-black text-sky-600 mb-1">
+                    <span class="counter-value" data-target="{{ (int)preg_replace('/[^0-9]/', '', $konten['stat_jumlah_mahasiswa']?->nilai ?: '420') }}">0</span>
                 </div>
-                <div class="text-[10px] font-bold uppercase tracking-widest text-slate-500 mt-1">Mahasiswa</div>
+                <div class="text-[10px] md:text-xs font-bold text-slate-500 uppercase tracking-widest text-center">Mahasiswa</div>
             </div>
 
-            <!-- BOTTOM RIGHT: Program Studi -->
-            <div class="absolute bottom-0 right-0 z-20 bg-white rounded-2xl shadow-xl border border-slate-100 px-6 py-4 text-left w-40 md:w-48">
-                <div class="text-3xl md:text-4xl font-extrabold text-blue-800 leading-none counter-value" 
-                     data-target="1713"
-                     data-suffix="">
-                    1.713
+            <!-- Floating Stat 4: Prodi (Bottom Right) -->
+            <div class="absolute bottom-4 md:bottom-20 right-0 md:-right-4 z-20 bg-white shadow-xl rounded-xl md:rounded-2xl p-4 md:p-6 flex flex-col items-center justify-center transform -rotate-3 hover:rotate-0 transition-transform duration-300 border border-slate-100 min-w-[140px] md:min-w-[220px]">
+                <div class="text-3xl md:text-5xl font-black text-blue-800 mb-1">
+                    <span class="counter-value" data-target="1713">0</span>
                 </div>
-                <div class="text-[10px] font-bold uppercase tracking-widest text-slate-500 mt-1">Program Studi</div>
+                <div class="text-[10px] md:text-xs font-bold text-slate-500 uppercase tracking-widest text-center">Program Studi</div>
             </div>
+            
         </div>
 
         <!-- 3 Portal Cards -->
@@ -117,9 +112,8 @@
 
         const animateCounter = (counter) => {
             const target = +counter.getAttribute('data-target');
-            const suffix = counter.getAttribute('data-suffix') || '';
-            const duration = 2000;
-            const frameDuration = 1000 / 60;
+            const duration = 2000; 
+            const frameDuration = 1000 / 60; 
             const totalFrames = Math.round(duration / frameDuration);
             let frame = 0;
             
@@ -130,11 +124,11 @@
                 const progress = easeOutQuad(frame / totalFrames);
                 const currentCount = Math.round(target * progress);
                 
-                counter.innerText = formatNumber(currentCount) + suffix;
+                counter.innerText = formatNumber(currentCount);
                 
                 if (frame === totalFrames) {
                     clearInterval(countInterval);
-                    counter.innerText = formatNumber(target) + suffix;
+                    counter.innerText = formatNumber(target);
                 }
             }, frameDuration);
         };
@@ -160,4 +154,3 @@
         });
     });
 </script>
-

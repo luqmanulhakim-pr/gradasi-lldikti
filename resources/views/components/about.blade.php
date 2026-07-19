@@ -44,6 +44,30 @@
             </svg>
         </div>
 
+        <!-- Statistik Section -->
+        <div class="relative z-20 bg-white/90 backdrop-blur-md border border-sky-100 shadow-xl rounded-3xl p-8 md:p-12 max-w-5xl mx-auto mb-24">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div class="p-4">
+                    <div class="text-4xl md:text-5xl font-extrabold text-gradasi-primary mb-2 drop-shadow-sm">
+                        {{ $konten['stat_jumlah_pt']?->nilai ?: '420' }}
+                    </div>
+                    <div class="text-slate-600 font-semibold uppercase tracking-wider text-sm">Perguruan Tinggi</div>
+                </div>
+                <div class="p-4 md:border-l md:border-r border-sky-100">
+                    <div class="text-4xl md:text-5xl font-extrabold text-gradasi-secondary mb-2 drop-shadow-sm">
+                        {{ $konten['stat_jumlah_dosen']?->nilai ?: '31.169' }}
+                    </div>
+                    <div class="text-slate-600 font-semibold uppercase tracking-wider text-sm">Dosen Aktif</div>
+                </div>
+                <div class="p-4">
+                    <div class="text-4xl md:text-5xl font-extrabold text-sky-600 mb-2 drop-shadow-sm">
+                        {{ $konten['stat_jumlah_mahasiswa']?->nilai ?: '756K+' }}
+                    </div>
+                    <div class="text-slate-600 font-semibold uppercase tracking-wider text-sm">Mahasiswa</div>
+                </div>
+            </div>
+        </div>
+
         <!-- 3 Portal Cards -->
         <div id="program" class="pt-4">
             <h3 class="text-xl md:text-2xl font-bold text-slate-700 mb-8 text-center md:text-left">Program Inisiatif Unggulan</h3>

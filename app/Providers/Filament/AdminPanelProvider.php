@@ -30,7 +30,7 @@ class AdminPanelProvider extends PanelProvider
             ->brandName('GRADASI Admin')
             ->brandLogo(asset('images/Gradasi.png'))
             ->brandLogoHeight('2.5rem')
-            ->favicon(asset('favicon.ico'))
+            ->favicon(asset('images/Gradasi.png'))
             ->colors([
                 'primary' => Color::hex('#1B3A6B'),   // Navy – warna utama GRADASI
                 'gray'    => Color::Slate,
